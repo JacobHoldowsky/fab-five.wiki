@@ -1,8 +1,15 @@
+# General
+
+As a project manager... 
+
+ * I want to see a thorough Readme file so I can learn more about the app.
+
+- [ ] Readme has been completed with a description of the app, screenshots, and plans for the future. See https://github.com/adamLovettApps/JamOut/blob/main/README.md for an example. 
 
 
-* As a project manager, I want to see a thorough Readme file so I can learn more about the app.
+* I want to see a custom favicon so I can find the app amongst other tabs
 
-- [ ] Readme has been completed with a description of the app, screenshots, and plans for the future 
+- [ ] Default Favicon has been updated to a custom image related to the app. See https://www.favicon-generator.org/ for a simple favicon generator 
 
 # Authentication
 
