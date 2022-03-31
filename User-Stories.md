@@ -26,24 +26,63 @@ As a developer...
 
 ## Sign up
 
-As a user... 
+* As a user, I'd like to sign up in order to build and view teams and create and view player posts
 
-* I'd like to sign up in order to build and view teams and create and view player posts
-
-- [ ] When not logged in, a link or button appears that takes me to the sign up page
+- [ ] When not logged in, a link or button appears that reads "Sign up"
+- [ ] Clicking on this link/button takes me to the Sign Up form
 - [ ] After filling out the form and hitting the submit button, a new account is created
 - [ ] Upon successful sign up, the user is logged in and directed to the home page.
 - [ ] The screen informs the user that he/she is currently logged in.
 
 ## Login
 
-* I'd like to login to see and build teams and player posts
+* As a user, I'd like to login to see and build teams and player posts
 
-- [ ] When not logged in, a link or button appears that takes me to the login page.
-- [ ] After filling out the form and hitting the submit button, user is logged in and directed to the home page.
+- [ ] When not logged in, a link or button appears that says "Login".
+- [ ] Clicking on this link/button takes me to the Login form
+- [ ] After filling out the form and hitting the submit button, user is logged in.
+- [ ] Upon login, user is redirected to the home page
 - [ ] The screen informs the user that he/she is currently logged in.
 
-* R: As an unauthorized user, I'd like to be able to login as a demo user to try out the website
+## Demo User Login
+
+* As a user, I'd like to be able to login as a demo user to try out the website
+
+- [ ] On the login form, there is a button that says "Login as a Demo User"
+- [ ] When this button is clicked, the user is logged in as a Demo User
+- [ ] The user is directed to the home page
+- [ ] The screen informs the user that he/she is logged in as a Demo User
+
+## Login error handling
+
+* As a developer, I want my Login form to have good error handling prevent users from logging in with the wrong information
+
+- [ ] if the username/password combination does not match, login fails
+
+* As a user, I want to know what I did wrong when an attempted login fails in order to correct my mistakes with ease
+
+- [ ] An error message is displayed to the user describing which information was incorrect
+
+## Sign up error handling
+
+* As a developer, I want my Sign Up form to have good error handling prevent users from signing up with invalid information
+
+- [ ] if the username already exists, sign up fails
+- [ ] if the password does not contain a capital letter, a number, and a special character, sign up fails
+- [ ] if the email already exists, sign up fails
+- [ ] if the passwords do not match, sign up fails
+
+* As a user, I want to know what I did wrong when an attempted sign up fails in order to correct my mistakes with ease
+
+- [ ] An error message is displayed to the user describing which information was incorrect
+
+## Log out
+
+* As a user, I want to be able to log out when I finish this session in order to protect my account
+
+- [ ] When logged in, a Log out link/button should be visible from any screen
+- [ ] When clicked, the user is logged out
+- [ ] User is redirected to login page
 
 # Teams
 
