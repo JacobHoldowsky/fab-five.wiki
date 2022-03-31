@@ -2,7 +2,7 @@
 
 * As a project manager, I want to see a thorough Readme file so I can learn more about the app.
 
-- [] Readme has been completed with a description of the app, screenshots, and plans for the future 
+- [ ] Readme has been completed with a description of the app, screenshots, and plans for the future 
 
 # Authentication
 
