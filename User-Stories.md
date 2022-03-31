@@ -1,23 +1,21 @@
 # General
 
-As a project manager... 
+ 
 
- ### I want to see a thorough Readme file so I can learn more about the app.
+ ### As a project manager, I want to see a thorough Readme file so I can learn more about the app.
 
 - [ ] Readme has been completed with a description of the app, screenshots, and plans for the future. See https://github.com/adamLovettApps/JamOut/blob/main/README.md for an example. 
 
 
-* I want to see a custom favicon so I can find the app amongst other tabs
+### As a project manager, I want to see a custom favicon so I can find the app amongst other tabs
 
 - [ ] Default Favicon has been updated to a custom image related to the app. See https://www.favicon-generator.org/ for a simple favicon generator 
 
-As a developer... 
-
-* I want to deploy my starter app to Heroku so that others will have easy access to my application. 
+### As a developer, I want to deploy my starter app to Heroku so that others will have easy access to my application. 
 
 - [ ] The app has been deployed to Heroku
 
-* I want to place my Github and LinkedIn link on the home page in order that potential employers and contacts can learn more about me and contact me.
+### As a developer, I want to place my Github and LinkedIn link on the home page in order that potential employers and contacts can learn more about me and contact me.
 
 - [ ] About links appear on home page of app
 
@@ -26,7 +24,7 @@ As a developer...
 
 ## Sign up
 
-* As a user, I'd like to sign up in order to build and view teams and create and view player posts
+### As a user, I'd like to sign up in order to build and view teams and create and view player posts
 
 - [ ] When not logged in, a link or button appears that reads "Sign up"
 - [ ] Clicking on this link/button takes me to the Sign Up form
@@ -36,7 +34,7 @@ As a developer...
 
 ## Login
 
-* As a user, I'd like to login to see and build teams and player posts
+### As a user, I'd like to login to see and build teams and player posts
 
 - [ ] When not logged in, a link or button appears that says "Login".
 - [ ] Clicking on this link/button takes me to the Login form
@@ -55,17 +53,17 @@ As a developer...
 
 ## Login error handling
 
-* As a developer, I want my Login form to have good error handling prevent users from logging in with the wrong information
+### As a developer, I want my Login form to have good error handling prevent users from logging in with the wrong information
 
 - [ ] if the username/password combination does not match, login fails
 
-* As a user, I want to know what I did wrong when an attempted login fails in order to correct my mistakes with ease
+### As a user, I want to know what I did wrong when an attempted login fails in order to correct my mistakes with ease
 
 - [ ] An error message is displayed to the user describing which information was incorrect
 
 ## Sign up error handling
 
-* As a developer, I want my Sign Up form to have good error handling prevent users from signing up with invalid information
+### As a developer, I want my Sign Up form to have good error handling prevent users from signing up with invalid information
 
 - [ ] if the username already exists, sign up fails
 - [ ] if the password does not contain a capital letter, a number, and a special character, sign up fails
@@ -78,7 +76,7 @@ As a developer...
 
 ## Log out
 
-* As a user, I want to be able to log out when I finish this session in order to protect my account
+### As a user, I want to be able to log out when I finish this session in order to protect my account
 
 - [ ] When logged in, a Log out link/button should be visible from any screen
 - [ ] When clicked, the user is logged out
