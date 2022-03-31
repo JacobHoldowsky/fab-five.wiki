@@ -138,6 +138,13 @@
 - [ ] Clicking on the confirm button should delete the team
 - [ ] The user should then be redirected to the team feed
 
+## Teams styling
+
+### As a user, I would like to see the team creation and update forms styled in order to have a more pleasant user experience
+
+- [ ] Create form is styled
+- [ ] Update form is styled
+
 # Team Comments
 
 ## Team comment creation
@@ -187,6 +194,13 @@
 
 - [ ] On each team comment posted by a particular user, there should be a delete button
 - [ ] When this button is clicked, the comment should be deleted and immediately disappear from view
+
+## Team Comments styling
+
+### As a user, I would like to see the team comment creation and update forms styled in order to have a more pleasant user experience
+
+- [ ] Create form is styled
+- [ ] Update form is styled
 
 # Player Posts
 
@@ -254,6 +268,13 @@
 - [ ] Pressing confirm should delete the Player Post
 - [ ] The user should be redirected to the Player's Profile Page with the deleted Player Post no longer displayed
 
+## Player Post styling
+
+### As a user, I would like to see the player post creation and update forms styled in order to have a more pleasant user experience
+
+- [ ] Create form is styled
+- [ ] Update form is styled
+
 # Player Post Comments
 
 ## Player Post Comment Create
@@ -297,7 +318,6 @@
 
 - [ ] The user should be notified that the Player Post comment edit was too long
 
-
 ## Player Post Comment Delete
 
 ### As a user, I'd like to DELETE my comments if I change my mind about commenting on a player post
@@ -305,6 +325,12 @@
 - [ ] On each Player Post Comment posted by a particular user, there should be a delete button
 - [ ] When this button is clicked, the comment should be deleted and immediately disappear from view
 
+## Player Post Comment styling
+
+### As a user, I would like to see the player post comment creation and update forms styled in order to have a more pleasant user experience
+
+- [ ] Create form is styled
+- [ ] Update form is styled
 
 # Follows
 
@@ -325,3 +351,9 @@ On every user's page other than the current user...
 - [ ] If the current user follows this user, there should be an unfollow button 
 - [ ] When clicked, the follow should be deleted
 - [ ] The followed user's teams should disappear from the current user's home feed
+
+## Follows styling
+
+### As a user, I would like to see the follow buttons styled in order to have a more pleasant user experience
+
+- [ ] Buttons are styled
