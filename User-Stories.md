@@ -231,8 +231,10 @@
 
 ### As a user, I'd like to READ already existent player posts in order to immerse myself in the world of my favorite athletes
 
+- [ ] The should be a main post page upon which all posts display
 - [ ] Every Player should have a profile page with all of his/her posts
 - [ ] When a post is clicked on, the user should be redirected to the player post detail page
+- [ ] Each post should have a link to the player profile
 
 ## Player Post Update
 
