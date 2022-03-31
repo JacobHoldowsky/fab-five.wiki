@@ -1,3 +1,9 @@
+
+
+* As a project manager, I want to see a thorough Readme file so I can learn more about the app.
+
+- [] Readme has been completed with a description of the app, screenshots, and plans for the future 
+
 # Authentication
 
 * C: As a new user, I'd like to sign up in order to build and view teams and create and view player posts
