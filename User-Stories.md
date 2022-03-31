@@ -11,10 +11,38 @@ As a project manager...
 
 - [ ] Default Favicon has been updated to a custom image related to the app. See https://www.favicon-generator.org/ for a simple favicon generator 
 
+As a developer... 
+
+* I want to deploy my starter app to Heroku so that others will have easy access to my application. 
+
+- [ ] The app has been deployed to Heroku
+
+* I want to place my Github and LinkedIn link on the home page in order that potential employers and contacts can learn more about me and contact me.
+
+- [ ] About links appear on home page of app
+
+
 # Authentication
 
-* C: As a new user, I'd like to sign up in order to build and view teams and create and view player posts
-* R: As a current user, I'd like to login to see teams and player posts
+## Sign up
+
+As a user... 
+
+* I'd like to sign up in order to build and view teams and create and view player posts
+
+- [ ] When not logged in, a link or button appears that takes me to the sign up page
+- [ ] After filling out the form and hitting the submit button, a new account is created
+- [ ] Upon successful sign up, the user is logged in and directed to the home page.
+- [ ] The screen informs the user that he/she is currently logged in.
+
+## Login
+
+* I'd like to login to see and build teams and player posts
+
+- [ ] When not logged in, a link or button appears that takes me to the login page.
+- [ ] After filling out the form and hitting the submit button, user is logged in and directed to the home page.
+- [ ] The screen informs the user that he/she is currently logged in.
+
 * R: As an unauthorized user, I'd like to be able to login as a demo user to try out the website
 
 # Teams
