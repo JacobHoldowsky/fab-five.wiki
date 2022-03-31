@@ -44,7 +44,7 @@
 
 ## Demo User Login
 
-* As a user, I'd like to be able to login as a demo user to try out the website
+### As a Project Manager, I'd like to be able to login as a demo user to try out the website
 
 - [ ] On the login form, there is a button that says "Login as a Demo User"
 - [ ] When this button is clicked, the user is logged in as a Demo User
@@ -70,7 +70,7 @@
 - [ ] if the email already exists, sign up fails
 - [ ] if the passwords do not match, sign up fails
 
-* As a user, I want to know what I did wrong when an attempted sign up fails in order to correct my mistakes with ease
+### As a user, I want to know what I did wrong when an attempted sign up fails in order to correct my mistakes with ease
 
 - [ ] An error message is displayed to the user describing which information was incorrect
 
@@ -81,6 +81,13 @@
 - [ ] When logged in, a Log out link/button should be visible from any screen
 - [ ] When clicked, the user is logged out
 - [ ] User is redirected to login page
+
+## Authentication styling
+
+### As a user, I would like to see the sign up and login forms styles in order to have a more pleasant user experience
+
+- [ ] Sign up form is styled
+- [ ] Login form is styled
 
 # Teams
 
