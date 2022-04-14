@@ -2,7 +2,11 @@
 
 ![Untitled Diagram-Home Feed drawio](https://user-images.githubusercontent.com/52753308/163453340-c55aa03f-1040-4879-964a-1045b3da0585.png)
 
-## Team Detail (Splash Page)
+## Team Feed (Splash Page)
+
+![Untitled Diagram-Teams drawio](https://user-images.githubusercontent.com/52753308/163454887-0df787c8-7f96-46d0-b786-5b6cf867864b.png)
+
+## Team Detail
 
 ![Untitled Diagram-Team drawio](https://user-images.githubusercontent.com/52753308/163453486-90b70da7-b4f6-4ca7-b8a7-347599b2b2ea.png)
 
