@@ -1,3 +1,5 @@
+## Users
+
 | name | data type | constraints |
 | ------------- | ------------- | --------------- |
 | id            | serial      |  primary key, not null  |
