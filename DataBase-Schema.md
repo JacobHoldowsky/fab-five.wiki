@@ -10,7 +10,7 @@
 | name | data type | constraints |
 | ------------- | ------------- | --------------- |
 | id            | serial      |  primary key, not null  |
-| img_src | text
+| img_src | text | not null
 | caption | string(150) | not null |
 | userId | integer | not null, foreign key references Users |
 | playerId | integer | not null, foreign key references Players |
