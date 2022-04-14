@@ -1,9 +1,12 @@
-MVP
-Hosting on Heroku
-The App is deployed on Heroku
+# MVP
 
-User Authorization
-Users can sign up, log in, and log out. Users can use a demo log in to try the site. Users can only access the site after logging in. Logged in users are directed to the main feed which displays their own and the posts of those they follow.
+The App is deployed on Heroku.
+
+## User Authorization
+Users can sign up, log in, and log out. 
+Users can use a demo log in to try the site. 
+Users can only access the site after logging in. 
+Logged in users are directed to the posts feed which displays all posts.
 
 ## CRUD Posts
 Users can create posts. 
